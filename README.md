@@ -1,4 +1,4 @@
-# The Dining Philosophers Problem 🍝
+# The Dining Philosophers Problem
 
 A visual simulation of the classic **Dining Philosophers** concurrency problem, written in Java (Swing).
 
